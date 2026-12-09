@@ -79,7 +79,8 @@
 	url = https://github.com/freundTech/mcpelauncher-webview
 [submodule "libjnivm"]
 	path = libjnivm
-	url = https://github.com/ChristopherHX/libjnivm.git
+	url = https://github.com/Icehunter/libjnivm.git
+	branch = bedrock-macos
 [submodule "mcpelauncher-errorwindow"]
 	path = mcpelauncher-errorwindow
 	url = https://github.com/minecraft-linux/mcpelauncher-errorwindow.git
